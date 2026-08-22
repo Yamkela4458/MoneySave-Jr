@@ -1,16 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZAR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Yamkela Lusithi | MoneySave Jr</title>
-
-    <!-- Main stylesheet -->
     <link rel="stylesheet" href="style.css">
-
-    <!-- Page-specific styles -->
-    <style>
-        /* Floating emoji and word styles */
+<style>
+/* Floating emojis */
         .floating-word {
             display: inline-block;
             margin: 0.5rem;
@@ -27,7 +23,6 @@
             margin: 0.5rem 0;
         }
 
-        /* Grid layout for inputs */
         .save-inputs {
             display: grid;
             gap: 1rem;
@@ -71,9 +66,11 @@
         }
     </style>
 </head>
+
+<!-- Body -->
 <body>
 
-<!-- Floating Save Words -->
+<!-- Background Words -->
 <span class="floating-word word1"><img src="images/yummy-emoji.gif" width="30"> Save</span>
 <span class="floating-word word2">Save</span>
 <span class="floating-word word3">Save</span>
@@ -82,14 +79,14 @@
 <!-- Save Section -->
 <section id="save" class="save-section" style="padding: 2rem; max-width: 1200px; margin: auto;">
 
-    <!-- Heading -->
+<!-- Heading -->
     <h2><img src="images/yummy-emoji.gif" width="100"> Let's Save Some Lunch Money Junior</h2>
     <p style="margin-bottom: 1rem; color: black; font-size: 18px;">
         Want to buy something big on Friday? Start saving small from Monday.
         Use this calculator to see how much you can save by spending a little less at the tuck shop each day.
     </p>
 
-    <!-- Input Fields -->
+<!-- Input -->
     <div class="save-inputs">
         <label>
             <img src="images/giphy.webp" width="50"> <h2>Pocket Money (R)</h2>
@@ -109,7 +106,7 @@
         <button onclick="calculateSavings()"><h4>Calculate My Savings</h4></button>
     </div>
 
-    <!-- Output -->
+<!-- Output -->
     <div id="results"> </div>
 
     <!-- Tip Section -->
@@ -118,7 +115,7 @@
     </div>
 </section>
 
-<!-- Savings Calculation Script -->
+<!-- Saving Script -->
 <script>
     function calculateSavings() {
         const dailyMoney = parseFloat(document.getElementById("dailyMoney").value);
@@ -152,7 +149,7 @@
 <!-- Footer -->
 <footer class="main-footer">
     <div class="footer-content">
-        <p>Created by Yamkela Lusithi</p> 
+        <p>Developed by Yamkela Lusithi</p> 
         <p>MoneySave Jr &copy; 2025</p>
     </div>
 </footer>
