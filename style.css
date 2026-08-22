@@ -199,7 +199,7 @@ body {
 
 /* Buttons */
 .start-planning-btn {
-    background-color: #ffc107;
+    background-color: burlywood;
     color: #333;
     font-family: 'Comic Sans MS', 'Poppins', sans-serif;
     font-size: clamp(1rem, 2.5vw, 1.2rem);
@@ -221,7 +221,7 @@ body {
 
 .start-planning-btn a {
     text-decoration: none;
-    color: #db0f83;
+    color: #e10101;
     font-family: cambria;
 }
 
