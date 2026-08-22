@@ -127,6 +127,76 @@ body {
     50% { transform: translateY(-10px) scale(1.1); }
 }
 
+/* Money box */
+.money-box {
+      max-width: 768px;
+      margin: 2rem auto;
+      padding: clamp(1rem, 4vw, 2rem);
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      color: #fff;
+      font-family: 'Times New Roman', Times, serif;
+      text-align: center;
+      position: relative;
+      z-index: 1;
+      animation: fadeInBox 1.5s ease-out forwards;
+    }
+
+    .money-box::before {
+      content: "";
+      position: absolute;
+      top: -20%;
+      left: -10%;
+      width: 150%;
+      height: 150%;
+      background: radial-gradient(circle at top left, #f6e19d, #c75905, #fab1a0);
+      opacity: 0.15;
+      z-index: -1;
+      animation: pulseBG 8s infinite alternate;
+    }
+
+    #animated-paragraph {
+      font-size: clamp(1.2rem, 3.5vw, 1.5rem);
+      line-height: 1.6;
+      background-image: linear-gradient(90deg, #e80404, #f10000, #eb0303);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      animation: lightWords 6s linear infinite;
+    }
+
+    @keyframes fadeInBox {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes lightWords {
+      from {
+        background-position: 0%;
+      }
+      to {
+        background-position: 100%;
+      }
+    }
+
+    @keyframes pulseBG {
+      from {
+        transform: scale(1);
+      }
+      to {
+        transform: scale(1.05);
+      }
+    }
+
 /* Buttons */
 .start-planning-btn {
     background-color: #ffc107;
