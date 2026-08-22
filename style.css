@@ -1,6 +1,4 @@
-/* =====================
-   Global Body Styles
-   ===================== */
+/* Body */
 body {
     background-image: url("images/Teens-savings-account.jpg");
     background-size: cover;
@@ -12,9 +10,7 @@ body {
     margin: 0;
 }
 
-/* =====================
-   Navigation Tabs
-   ===================== */
+/* Navigation Tabs */
 .nav-tabs {
     display: flex;
     justify-content: center;
@@ -54,7 +50,7 @@ body {
     transform: scale(0.95);
 }
 
-/* === Navigation Animations === */
+/* Navigation style */
 @keyframes floatIdle {
     0%, 100% { transform: translateY(0); }
     50% { transform: translateY(-4px); }
@@ -74,20 +70,17 @@ body {
     100% { transform: scale(1); }
 }
 
-/* =====================
-   Hero Section Typewriter
-   ===================== */
+/* Hero Section */
 .typewriter-glow {
     font-family: 'Courier New', Courier, monospace;
     font-size: clamp(1.5rem, 5vw, 3.2rem);
-    color: #fff;
+    color: rgb(239, 43, 4);
     white-space: nowrap;
     overflow: hidden;
     border-right: 3px solid rgba(255,255,255,0.75);
     width: 100%;
     animation: typing 3s steps(20, end) forwards,
                blink-caret 0.75s step-end infinite;
-    text-shadow: 0 0 10px #00ffd5, 0 0 20px #00ffd5, 0 0 40px #00ffd5;
 }
 
 @keyframes typing {
@@ -96,12 +89,10 @@ body {
 }
 
 @keyframes blink-caret {
-    50% { border-color: transparent; }
+    100% { border-color: transparent; }
 }
 
-/* =====================
-   Floating Words Section
-   ===================== */
+/* Floating Words */
 .vibe-zone {
     height: 150px;
     display: flex;
@@ -136,9 +127,7 @@ body {
     50% { transform: translateY(-10px) scale(1.1); }
 }
 
-/* =====================
-   Buttons
-   ===================== */
+/* Buttons */
 .start-planning-btn {
     background-color: #ffc107;
     color: #333;
@@ -171,9 +160,7 @@ body {
     box-shadow: 0 0 0 4px rgba(255, 193, 7, 0.4);
 }
 
-/* =====================
-   Scenarios Section
-   ===================== */
+/* Scenarios Section */
 #Scenarios {
     display: flex;
     flex-wrap: wrap;
@@ -227,9 +214,7 @@ body {
     line-height: 1.5;
 }
 
-/* =====================
-   Footer
-   ===================== */
+/* Footer */
 .main-footer {
     background-color: #222;
     color: #eee;
@@ -245,9 +230,7 @@ body {
     font-family: 'Comic Neue', sans-serif;
 }
 
-/* =====================
-   Save Page Specific Styles
-   ===================== */
+/* Save Page */
 #save {
     background-image: url('images/IMG_9040.JPG');
     background-size: cover;
@@ -339,13 +322,11 @@ body {
     100% { transform: translateY(0); opacity: 0.5; }
 }
 
-/* Position individual floating words */
 .word1 { top: 20px; left: 10%; animation-delay: 0s; }
 .word2 { top: 60px; right: 15%; animation-delay: 1s; }
 .word3 { bottom: 20px; left: 20%; animation-delay: 2s; }
 .word4 { bottom: 60px; right: 10%; animation-delay: 3s; }
 
-/* Responsive Adjustments */
 @media (max-width: 768px) {
     #save {
         padding: 1.5rem;
