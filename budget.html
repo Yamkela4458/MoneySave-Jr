@@ -1,16 +1,14 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-ZAR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Yamkela Lusithi | MoneySave Jr</title>
-
-    <!-- Main stylesheet -->
     <link rel="stylesheet" href="style.css">
 </head>
+    
 <body>
-
-    <!-- Budget Section -->
+<!-- Budget Section -->
     <section id="budget" class="budget-section">
         <div class="budget-container">
 
@@ -20,7 +18,7 @@
                 Let's Build Your Weekly Budget
             </h2>
 
-            <!-- Intro paragraph -->
+            <!-- Intro -->
             <p class="budget-intro">
                 Enter your allowance and plan your spending. Make sure your money works for you, not against you, Kiddo.
             </p>
@@ -40,7 +38,7 @@
                     </tr>
                 </thead>
                 <tbody id="budgetTable">
-                    <!-- Example row -->
+                    <!-- Example -->
                     <tr>
                         <td><input type="text" placeholder="e.g. Lunch"></td>
                         <td><input type="number" class="budgetAmount"></td>
@@ -54,7 +52,7 @@
                         <td><input type="text" placeholder="Plan details"></td>
                     </tr>
 
-                    <!-- Additional blank rows for user input -->
+                    <!-- blank rows for user input -->
                     <tr>
                         <td><input type="text"></td>
                         <td><input type="number" class="budgetAmount"></td>
@@ -106,19 +104,17 @@
                 </tbody>
             </table>
 
-            <!-- Calculate button -->
-            <button class="calculate-btn" onclick="calculateBudget()">Calculate Budget</button>
+<!-- Calculate button -->
+    <button class="calculate-btn" onclick="calculateBudget()">Calculate Budget</button>
+<!-- Results and tips -->
+    <div id="budgetResults" class="budget-results"></div>
+    <div id="budgetTip" class="budget-tip"></div>
+    </div>
+</section>
 
-            <!-- Results and tips -->
-            <div id="budgetResults" class="budget-results"></div>
-            <div id="budgetTip" class="budget-tip"></div>
-
-        </div>
-    </section>
-
-    <!-- Budget calculation script -->
+<!-- Budget script -->
     <script>
-        function calculateBudget() {
+            function calculateBudget() {
             // Get user allowance
             const allowance = parseFloat(document.getElementById("allowance").value);
             const amounts = document.querySelectorAll(".budgetAmount");
@@ -177,11 +173,10 @@
     <!-- Footer -->
     <footer class="main-footer">
         <div class="footer-content">
-            <p>Created by Yamkela Lusithi</p>
-            <p>MoneySave Jr © 2025</p>
+            <p>Developed by Yamkela Lusithi</p>
+            <p>MoneySave Jr &copy; 2025</p>
         </div>
     </footer>
 
 </body>
 </html>
-
