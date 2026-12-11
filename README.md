@@ -1,7 +1,8 @@
-*A fun, interactive financial literacy website for kids, built for the FNB App Academy Challenge.*
+*A fun, interactive financial literacy website for kids, developed for the FNB App Academy Challenge.*
 
 MoneySave Jr helps young learners plan, save, and spend their pocket money wisely with engaging tools and real-life scenarios they can relate to.
-Features
+
+# Features
 Savings Calculator: Calculate how much money you can save by spending a little less each day.
 
 Spending Decisions: Interactive stories showing real-world examples of saving vs spending.
@@ -19,9 +20,9 @@ Teachers introducing basic financial literacy
 
 Parents teaching kids about budgeting and savings
 
-*Built With:*
+*Developed With:*
 HTML, CSS, JavaScript: Core web technologies
 
 Responsive Design: Mobile and desktop friendly
 
-Animations: Using keyframes, transitions, and fun micro-interactions
+Animations: keyframes, transitions, and fun micro-interactions
