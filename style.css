@@ -161,7 +161,7 @@ body {
     #animated-paragraph {
       font-size: clamp(1.2rem, 3.5vw, 1.5rem);
       line-height: 1.6;
-      background-image: linear-gradient(90deg, #e80404, #f10000, #eb0303);
+      background-image: linear-gradient(90deg, #e80404, #f15000, #fb3c02);
       background-clip: text;
       -webkit-background-clip: text;
       color: transparent;
