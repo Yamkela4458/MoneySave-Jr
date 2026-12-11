@@ -14,10 +14,6 @@
             color: #f3ab06;
         }
 
-        img {
-            border-radius: 20%;
-        }
-
         h2 {
             color: #f3ab06;
             margin: 0.5rem 0;
@@ -71,17 +67,17 @@
 <body>
 
 <!-- Background Words -->
-<span class="floating-word word1"><img src="images/yummy-emoji.gif" width="30"> Save</span>
+<span class="floating-word word1">Save</span>
 <span class="floating-word word2">Save</span>
 <span class="floating-word word3">Save</span>
-<span class="floating-word word4"><img src="images/yummy-emoji.gif" width="30"> Save!</span>
+<span class="floating-word word4">Save</span>
 
 <!-- Save Section -->
-<section id="save" class="save-section" style="padding: 2rem; max-width: 1200px; margin: auto;">
+<section id="save" class="save-section" style="padding: 2rem; max-width: 1200px; margin: auto; font: merriweather;">
 
 <!-- Heading -->
     <h2>Let's Save Some Lunch Money Junior</h2>
-    <p style="margin-bottom: 1rem; color: black; font-size: 18px;">
+    <p style="margin-bottom: 1rem; color: rgb(253, 84, 0); font-size: 16px;">
         Want to buy something big on Friday? Start saving small from Monday.
         Use this calculator to see how much you can save by spending a little less at the tuck shop each day.
     </p>
@@ -89,17 +85,17 @@
 <!-- Input -->
     <div class="save-inputs">
         <label>
-            <img src="images/giphy.webp" width="50"> <h2>Pocket Money (R)</h2>
+            <h2>Pocket Money (R)</h2>
             <input type="number" id="dailyMoney" placeholder="e.g. 20" />
         </label>
 
         <label>
-            <img src="images/giphy (1).webp" width="50"> <h2>Daily Spend (R)</h2>
+            <h2>Daily Spend (R)</h2>
             <input type="number" id="dailySpend" placeholder="e.g. 15" />
         </label>
 
         <label>
-            <img src="images/giphy (2).webp" width="50"> <h2>Number of School Days</h2>
+            <h2>Number of School Days</h2>
             <input type="number" id="days" value="5" />
         </label>
 
@@ -111,7 +107,7 @@
 
     <!-- Tip Section -->
     <div id="tip">
-        💡 Tip: If you save R10 a week, you'll have over R500 in a year!
+        Tip: If you save R10 a week, you'll have over R500 in a year!
     </div>
 </section>
 
@@ -131,7 +127,7 @@
         const dailySave = dailyMoney - dailySpend;
 
         if (dailySave < 0) {
-            document.getElementById("results").innerText = "You're spending more than you get. Try again!";
+            document.getElementById("results").innerText = "Oops! You are spending more than you get. Try again!";
             return;
         }
 
@@ -139,9 +135,9 @@
 
         // Display results
         document.getElementById("results").innerHTML = `
-            🎉 You'll save <strong>R${dailySave.toFixed(2)}</strong> per day. <br>
+            Yay! You'll save <strong>R${dailySave.toFixed(2)}</strong> per day. <br>
             That's <strong>R${totalSave.toFixed(2)}</strong> saved in ${days} days!<br><br>
-            That's enough for: <br>🍔 Small burger (R25) <br>📶 2x Airtime packs (R12.50 each)
+            That's enough for: <br> Small burger (R25) <br> 2x Airtime packs (R12.50 each)
         `;
     }
 </script>
