@@ -14,7 +14,7 @@ Financial Lessons: Bite-sized tips, animations, and floating words to make money
 Kid-Friendly UI: Bright visuals, moving elements, animated lists, and engaging interactions for junior users.
 
 # Target Audience:
-Young learners (ages 10–14)
+Young learners (ages 10 - 14)
 
 Teachers introducing basic financial literacy
 
